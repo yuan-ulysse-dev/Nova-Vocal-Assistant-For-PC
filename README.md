@@ -31,9 +31,9 @@ source .venv/bin/activate
 
 ### 4. Install Dependencies
 Install the required packages using pip or in your environment settings:
-python -m pip install pyttsx3
-python -m pip install SpeechRecognition
-python -m pip install openai==0.28
+-> python -m pip install pyttsx3
+-> python -m pip install SpeechRecognition
+-> python -m pip install openai==0.28
 (Note: If you run into issues installing PyAudio on Windows, use python -m pip install pyaudio --prefer-binary)
 
 ### 🔑 Configuration Before Running:
